@@ -144,3 +144,34 @@ independent expert judgments.
 
 The exact cleaned score matrices and evaluation inputs
 are not currently distributed in this repository.
+
+## Independent Computational Verification
+
+The following stages were rerun locally using the saved
+Java and Python benchmark inputs:
+
+| Stage | Java | Python |
+|---|---|---|
+| TF-IDF scoring | Exact match | Exact match |
+| UniXcoder semantic scores | Exact match | Exact match |
+| Agreement features | Exact match | Exact match |
+| Five-fold AUROC evaluation | Exact match | Exact match |
+| Statistical summaries | Exact match | Exact match |
+
+UniXcoder model: microsoft/unixcoder-base
+Inference device: CPU
+Batch size: 2
+Maximum sequence length: 192
+Embedding normalization: L2
+
+Both languages reproduced their original semantic score
+matrices with maximum absolute difference 0.0.
+
+Java lexical scores were computed using the original
+758-function corpus before removing document java/0030.
+Fitting TF-IDF after cleaning does not reproduce the
+original scores.
+
+The tests reused locally available benchmark inputs.
+Independent reconstruction from the downloaded source
+dataset remains to be verified.

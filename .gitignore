@@ -22,3 +22,14 @@ checkpoints/
 # Temporary reproduction workspaces
 /reproduction_java/
 /reproduction_python/
+
+# Temporary lexical and semantic reproduction tests
+/reproduction_java_original/
+/verify_lexical.py
+/verify_java_original_tfidf.py
+/diagnose_java_lexical.py
+/inspect_semantic.py
+/test_unixcoder_loading.py
+
+# Temporary semantic verification
+/verify_java_semantic.py
