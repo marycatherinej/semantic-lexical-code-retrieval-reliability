@@ -39,3 +39,5 @@ checkpoints/
 /rebuild_from_source/
 
 /inspect_review_dependency.py
+
+/verify_expert_cleaning.py
