@@ -1,0 +1,35 @@
+{
+  "documents": 943,
+  "queries": 99,
+  "expert_judgments": 956,
+  "semantic_accuracy": 0.6363636363636364,
+  "lexical_accuracy": 0.3939393939393939,
+  "hybrid_accuracy": 0.5454545454545454,
+  "mean_agreement": 0.37373737373737376,
+  "feature_comparison": {
+    "semantic_top_score": {
+      "changed_queries": 0,
+      "maximum_absolute_difference": 5.551115123125783e-17
+    },
+    "semantic_margin": {
+      "changed_queries": 0,
+      "maximum_absolute_difference": 9.71445146547012e-17
+    },
+    "agreement_at_3": {
+      "changed_queries": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "semantic_correct": {
+      "changed_queries": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "lexical_correct": {
+      "changed_queries": 0,
+      "maximum_absolute_difference": 0.0
+    },
+    "hybrid_correct": {
+      "changed_queries": 0,
+      "maximum_absolute_difference": 0.0
+    }
+  }
+}

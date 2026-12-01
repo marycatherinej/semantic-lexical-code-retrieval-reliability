@@ -1,0 +1,10 @@
+{
+  "model": "TF-IDF word unigram and bigram",
+  "features": 57573,
+  "queries": 99,
+  "documents": 943,
+  "score_matrix_shape": [
+    99,
+    943
+  ]
+}

@@ -1,0 +1,991 @@
+query_id,query,rank,doc_id,score
+q00,aes encryption,1,python/0513,0.21272303841793294
+q00,aes encryption,2,python/0402,0.16203319722826104
+q00,aes encryption,3,python/0249,0.16197667270310484
+q00,aes encryption,4,python/0491,0.14823847837878867
+q00,aes encryption,5,python/0386,0.1426601924225005
+q00,aes encryption,6,python/0745,0.11248438962451146
+q00,aes encryption,7,python/0860,0.11137705948220868
+q00,aes encryption,8,python/0658,0.09743786616089671
+q00,aes encryption,9,python/0657,0.08804674111784352
+q00,aes encryption,10,python/0465,0.08505623580697294
+q01,all permutations of a list,1,python/0157,0.2057210399494795
+q01,all permutations of a list,2,python/0349,0.15563574280868803
+q01,all permutations of a list,3,python/0851,0.14767317845444572
+q01,all permutations of a list,4,python/0015,0.14601185718624837
+q01,all permutations of a list,5,python/0552,0.1294582341754127
+q01,all permutations of a list,6,python/0050,0.11864311974093608
+q01,all permutations of a list,7,python/0767,0.08694633406990787
+q01,all permutations of a list,8,python/0646,0.08270705110125834
+q01,all permutations of a list,9,python/0431,0.0778103126189682
+q01,all permutations of a list,10,python/0018,0.06952792213692645
+q02,binomial distribution,1,python/0154,0.2160037626265328
+q02,binomial distribution,2,python/0277,0.17483137839680235
+q02,binomial distribution,3,python/0884,0.1174505119017099
+q02,binomial distribution,4,python/0118,0.1129489864919739
+q02,binomial distribution,5,python/0276,0.10497749751927207
+q02,binomial distribution,6,python/0464,0.09943033047968301
+q02,binomial distribution,7,python/0545,0.07042417756562344
+q02,binomial distribution,8,python/0864,0.06193474400738018
+q02,binomial distribution,9,python/0180,0.06024581327024467
+q02,binomial distribution,10,python/0741,0.05489226781046091
+q03,buffered file reader read text,1,python/0463,0.2561198363378745
+q03,buffered file reader read text,2,python/0531,0.16696303947053637
+q03,buffered file reader read text,3,python/0700,0.1377201154158835
+q03,buffered file reader read text,4,python/0052,0.13076309581406173
+q03,buffered file reader read text,5,python/0117,0.12810000980045416
+q03,buffered file reader read text,6,python/0156,0.11791717941345153
+q03,buffered file reader read text,7,python/0454,0.11129772800875068
+q03,buffered file reader read text,8,python/0667,0.11122550360692285
+q03,buffered file reader read text,9,python/0637,0.1102532937471114
+q03,buffered file reader read text,10,python/0638,0.1102532937471114
+q04,concatenate several file remove header lines,1,python/0234,0.22139613507155811
+q04,concatenate several file remove header lines,2,python/0086,0.1209814268299504
+q04,concatenate several file remove header lines,3,python/0855,0.11899314729932023
+q04,concatenate several file remove header lines,4,python/0099,0.1124119044891355
+q04,concatenate several file remove header lines,5,python/0931,0.10979598040852004
+q04,concatenate several file remove header lines,6,python/0087,0.10651667506429735
+q04,concatenate several file remove header lines,7,python/0776,0.0660941969715088
+q04,concatenate several file remove header lines,8,python/0710,0.06243751258627176
+q04,concatenate several file remove header lines,9,python/0709,0.060981352798397635
+q04,concatenate several file remove header lines,10,python/0514,0.05778678048498674
+q05,confusion matrix,1,python/0647,0.3272995635522294
+q05,confusion matrix,2,python/0669,0.3166213112043845
+q05,confusion matrix,3,python/0341,0.2562395556614342
+q05,confusion matrix,4,python/0423,0.2458653318654665
+q05,confusion matrix,5,python/0894,0.24519309856841792
+q05,confusion matrix,6,python/0803,0.21856714189680446
+q05,confusion matrix,7,python/0668,0.21343514156191856
+q05,confusion matrix,8,python/0550,0.17650724020201602
+q05,confusion matrix,9,python/0551,0.1753567955763584
+q05,confusion matrix,10,python/0763,0.16486137297022535
+q06,connect to sql,1,python/0706,0.27420815787435177
+q06,connect to sql,2,python/0815,0.22695296531874867
+q06,connect to sql,3,python/0769,0.19713086176595043
+q06,connect to sql,4,python/0420,0.1410558855441842
+q06,connect to sql,5,python/0009,0.13330658844137422
+q06,connect to sql,6,python/0796,0.1255602431960318
+q06,connect to sql,7,python/0923,0.12231913443399023
+q06,connect to sql,8,python/0201,0.1033838436770377
+q06,connect to sql,9,python/0294,0.06441349351989883
+q06,connect to sql,10,python/0130,0.0633643149273141
+q07,convert a date string into yyyymmdd,1,python/0853,0.20432782822702883
+q07,convert a date string into yyyymmdd,2,python/0108,0.13733239014424353
+q07,convert a date string into yyyymmdd,3,python/0540,0.124488337280556
+q07,convert a date string into yyyymmdd,4,python/0032,0.12410297014155666
+q07,convert a date string into yyyymmdd,5,python/0925,0.11407592509788983
+q07,convert a date string into yyyymmdd,6,python/0351,0.11359093964450424
+q07,convert a date string into yyyymmdd,7,python/0395,0.11257635347755657
+q07,convert a date string into yyyymmdd,8,python/0027,0.11002407817604873
+q07,convert a date string into yyyymmdd,9,python/0768,0.09168361548043114
+q07,convert a date string into yyyymmdd,10,python/0252,0.09032711017693221
+q08,convert a utc time to epoch,1,python/0027,0.31937947788108356
+q08,convert a utc time to epoch,2,python/0872,0.14773681909356967
+q08,convert a utc time to epoch,3,python/0222,0.12005890208277696
+q08,convert a utc time to epoch,4,python/0425,0.10342711701908948
+q08,convert a utc time to epoch,5,python/0613,0.09759607476812097
+q08,convert a utc time to epoch,6,python/0768,0.09357642692269899
+q08,convert a utc time to epoch,7,python/0296,0.08871036577291361
+q08,convert a utc time to epoch,8,python/0348,0.086337428248329
+q08,convert a utc time to epoch,9,python/0409,0.08229340262243913
+q08,convert a utc time to epoch,10,python/0717,0.07395463884686052
+q09,convert decimal to hex,1,python/0757,0.1746798975699487
+q09,convert decimal to hex,2,python/0251,0.1185967296548617
+q09,convert decimal to hex,3,python/0268,0.11192428343808894
+q09,convert decimal to hex,4,python/0740,0.1072983182606877
+q09,convert decimal to hex,5,python/0571,0.10655708694932314
+q09,convert decimal to hex,6,python/0233,0.06380908626345592
+q09,convert decimal to hex,7,python/0578,0.06115079279912994
+q09,convert decimal to hex,8,python/0362,0.0589747819212485
+q09,convert decimal to hex,9,python/0849,0.05612553921659455
+q09,convert decimal to hex,10,python/0859,0.05581289807408534
+q10,convert html to pdf,1,python/0897,0.13125169753111113
+q10,convert html to pdf,2,python/0888,0.11728954360657351
+q10,convert html to pdf,3,python/0701,0.10407082918653965
+q10,convert html to pdf,4,python/0187,0.08801672929856624
+q10,convert html to pdf,5,python/0801,0.08592667066682935
+q10,convert html to pdf,6,python/0128,0.08055816821815356
+q10,convert html to pdf,7,python/0634,0.08012864325441627
+q10,convert html to pdf,8,python/0495,0.0792645778341632
+q10,convert html to pdf,9,python/0359,0.07872242207311968
+q10,convert html to pdf,10,python/0875,0.06497470230636732
+q11,convert int to bool,1,python/0609,0.21276677627975743
+q11,convert int to bool,2,python/0870,0.19928137115851774
+q11,convert int to bool,3,python/0233,0.19585358312532025
+q11,convert int to bool,4,python/0008,0.17899891501601103
+q11,convert int to bool,5,python/0127,0.16063769762076102
+q11,convert int to bool,6,python/0934,0.09633156193559009
+q11,convert int to bool,7,python/0230,0.08629027903502946
+q11,convert int to bool,8,python/0297,0.08289293844090885
+q11,convert int to bool,9,python/0421,0.0803222283721115
+q11,convert int to bool,10,python/0268,0.07799141889068711
+q12,convert int to string,1,python/0297,0.19043489563752225
+q12,convert int to string,2,python/0757,0.18956382627364887
+q12,convert int to string,3,python/0768,0.1625726201380857
+q12,convert int to string,4,python/0230,0.11642904629198746
+q12,convert int to string,5,python/0355,0.0980452076013012
+q12,convert int to string,6,python/0515,0.09787131680788305
+q12,convert int to string,7,python/0351,0.09056694410778011
+q12,convert int to string,8,python/0008,0.09010762410202232
+q12,convert int to string,9,python/0233,0.0896297480433432
+q12,convert int to string,10,python/0797,0.08906586107586825
+q13,convert json to csv,1,python/0606,0.197580489543381
+q13,convert json to csv,2,python/0804,0.1825763201349621
+q13,convert json to csv,3,python/0764,0.14574612922824243
+q13,convert json to csv,4,python/0676,0.1418748830071709
+q13,convert json to csv,5,python/0715,0.13269144983461956
+q13,convert json to csv,6,python/0117,0.10911228480533156
+q13,convert json to csv,7,python/0256,0.08682690166120985
+q13,convert json to csv,8,python/0390,0.08054496833618631
+q13,convert json to csv,9,python/0290,0.08020587330847283
+q13,convert json to csv,10,python/0628,0.07859888347416122
+q14,convert string to number,1,python/0515,0.12709664074924212
+q14,convert string to number,2,python/0230,0.11982658495052827
+q14,convert string to number,3,python/0789,0.11420311107638959
+q14,convert string to number,4,python/0355,0.10843194321689412
+q14,convert string to number,5,python/0406,0.1065946226714992
+q14,convert string to number,6,python/0256,0.09868237289163598
+q14,convert string to number,7,python/0404,0.08758598458420268
+q14,convert string to number,8,python/0629,0.08729506416733357
+q14,convert string to number,9,python/0018,0.08515016381921131
+q14,convert string to number,10,python/0368,0.08361860218590812
+q15,converting uint8 array to image,1,python/0011,0.2158154313827329
+q15,converting uint8 array to image,2,python/0728,0.14037693765281845
+q15,converting uint8 array to image,3,python/0733,0.13631875699778287
+q15,converting uint8 array to image,4,python/0917,0.10419023522090803
+q15,converting uint8 array to image,5,python/0306,0.09957986504500531
+q15,converting uint8 array to image,6,python/0900,0.09434943038310183
+q15,converting uint8 array to image,7,python/0575,0.09143225236183634
+q15,converting uint8 array to image,8,python/0186,0.08217764306627176
+q15,converting uint8 array to image,9,python/0023,0.079597873420761
+q15,converting uint8 array to image,10,python/0768,0.07949270184751958
+q16,copy to clipboard,1,python/0831,0.3447673997497941
+q16,copy to clipboard,2,python/0620,0.2492620495866264
+q16,copy to clipboard,3,python/0304,0.17838009535630728
+q16,copy to clipboard,4,python/0321,0.17332197496889318
+q16,copy to clipboard,5,python/0238,0.169896536997256
+q16,copy to clipboard,6,python/0832,0.1443570914503512
+q16,copy to clipboard,7,python/0053,0.05642238983319861
+q16,copy to clipboard,8,python/0510,0.05419683531229605
+q16,copy to clipboard,9,python/0394,0.04918656604611434
+q16,copy to clipboard,10,python/0808,0.04176360814355291
+q17,copying a file to a path,1,python/0686,0.15107645261115796
+q17,copying a file to a path,2,python/0181,0.12275575145672864
+q17,copying a file to a path,3,python/0106,0.10933417568338298
+q17,copying a file to a path,4,python/0687,0.10771103749806223
+q17,copying a file to a path,5,python/0124,0.10461736897400542
+q17,copying a file to a path,6,python/0394,0.10179828864529543
+q17,copying a file to a path,7,python/0335,0.09618246782850015
+q17,copying a file to a path,8,python/0804,0.08708599445426925
+q17,copying a file to a path,9,python/0531,0.08454194719529559
+q17,copying a file to a path,10,python/0073,0.08249530701731096
+q18,create cookie,1,python/0060,0.180441901453315
+q18,create cookie,2,python/0059,0.15047681249621905
+q18,create cookie,3,python/0697,0.12663501695001358
+q18,create cookie,4,python/0714,0.11925062901745756
+q18,create cookie,5,python/0315,0.08827341360858777
+q18,create cookie,6,python/0541,0.06553083975369976
+q18,create cookie,7,python/0721,0.061865530171939985
+q18,create cookie,8,python/0931,0.0473517518382055
+q18,create cookie,9,python/0737,0.0410245451150938
+q18,create cookie,10,python/0440,0.03994981412789601
+q19,custom http error response,1,python/0843,0.1982965931685734
+q19,custom http error response,2,python/0844,0.19694113065281932
+q19,custom http error response,3,python/0413,0.17504793688644305
+q19,custom http error response,4,python/0555,0.1438432867093847
+q19,custom http error response,5,python/0656,0.12186288048661956
+q19,custom http error response,6,python/0390,0.11688333714806562
+q19,custom http error response,7,python/0621,0.0971064672118813
+q19,custom http error response,8,python/0317,0.09072059987377162
+q19,custom http error response,9,python/0200,0.08649732599133947
+q19,custom http error response,10,python/0193,0.08315283188485233
+q20,deducting the median from each column,1,python/0602,0.26875330431315964
+q20,deducting the median from each column,2,python/0761,0.13078644832329822
+q20,deducting the median from each column,3,python/0916,0.1300211920326819
+q20,deducting the median from each column,4,python/0013,0.12455960467804547
+q20,deducting the median from each column,5,python/0432,0.11152220374039018
+q20,deducting the median from each column,6,python/0176,0.10700431124995048
+q20,deducting the median from each column,7,python/0852,0.10473386628270072
+q20,deducting the median from each column,8,python/0033,0.09387652459357196
+q20,deducting the median from each column,9,python/0295,0.07989850139533737
+q20,deducting the median from each column,10,python/0788,0.07673784858746183
+q21,deserialize json,1,python/0836,0.22964597953750332
+q21,deserialize json,2,python/0466,0.18353035312944357
+q21,deserialize json,3,python/0042,0.15119259218365874
+q21,deserialize json,4,python/0452,0.14244063795272266
+q21,deserialize json,5,python/0663,0.14102386693765806
+q21,deserialize json,6,python/0390,0.09504310147025108
+q21,deserialize json,7,python/0753,0.08674480562879529
+q21,deserialize json,8,python/0787,0.08621530626542176
+q21,deserialize json,9,python/0605,0.0860791489289854
+q21,deserialize json,10,python/0317,0.08041176724038121
+q22,encode url,1,python/0381,0.27906865701401645
+q22,encode url,2,python/0382,0.243199957130373
+q22,encode url,3,python/0567,0.17638300221040892
+q22,encode url,4,python/0577,0.12111860816017608
+q22,encode url,5,python/0471,0.11720886363257484
+q22,encode url,6,python/0318,0.11663727379016352
+q22,encode url,7,python/0366,0.10591843745390216
+q22,encode url,8,python/0878,0.09218574162851988
+q22,encode url,9,python/0712,0.08908297980673444
+q22,encode url,10,python/0705,0.08850827956372637
+q23,encrypt aes ctr mode,1,python/0402,0.417398674171846
+q23,encrypt aes ctr mode,2,python/0249,0.22922405850372335
+q23,encrypt aes ctr mode,3,python/0354,0.22912795580685885
+q23,encrypt aes ctr mode,4,python/0499,0.19947914366204567
+q23,encrypt aes ctr mode,5,python/0860,0.18545979011459882
+q23,encrypt aes ctr mode,6,python/0248,0.14295938239280787
+q23,encrypt aes ctr mode,7,python/0657,0.13271435914754828
+q23,encrypt aes ctr mode,8,python/0658,0.13211179492165012
+q23,encrypt aes ctr mode,9,python/0151,0.1227563118882505
+q23,encrypt aes ctr mode,10,python/0465,0.11838783526186801
+q24,export to excel,1,python/0001,0.2068090912907903
+q24,export to excel,2,python/0913,0.1453436814868412
+q24,export to excel,3,python/0777,0.12077344819285038
+q24,export to excel,4,python/0058,0.09297301139327774
+q24,export to excel,5,python/0417,0.07878505867116993
+q24,export to excel,6,python/0374,0.07269225663319864
+q24,export to excel,7,python/0399,0.044621059165922516
+q24,export to excel,8,python/0874,0.03391798852021184
+q24,export to excel,9,python/0896,0.0331460776318958
+q24,export to excel,10,python/0089,0.032902336295697415
+q25,extract data from html content,1,python/0074,0.18559573726296758
+q25,extract data from html content,2,python/0313,0.13765248779299993
+q25,extract data from html content,3,python/0503,0.13531041073768016
+q25,extract data from html content,4,python/0331,0.10819515736712823
+q25,extract data from html content,5,python/0290,0.09554501252311243
+q25,extract data from html content,6,python/0634,0.09226286535444758
+q25,extract data from html content,7,python/0908,0.08451800983734267
+q25,extract data from html content,8,python/0604,0.08324195704754034
+q25,extract data from html content,9,python/0861,0.08067122042611724
+q25,extract data from html content,10,python/0495,0.07573037525372864
+q26,extract latitude and longitude from given input,1,python/0162,0.3151844027410939
+q26,extract latitude and longitude from given input,2,python/0400,0.2044969260835509
+q26,extract latitude and longitude from given input,3,python/0164,0.1912214967849735
+q26,extract latitude and longitude from given input,4,python/0713,0.18294562981098555
+q26,extract latitude and longitude from given input,5,python/0398,0.1573276246804043
+q26,extract latitude and longitude from given input,6,python/0161,0.11654229062514268
+q26,extract latitude and longitude from given input,7,python/0160,0.113035679005859
+q26,extract latitude and longitude from given input,8,python/0399,0.07444402634501632
+q26,extract latitude and longitude from given input,9,python/0627,0.04729933639639972
+q26,extract latitude and longitude from given input,10,python/0619,0.04216234118187523
+q27,extracting data from a text file,1,python/0931,0.1775763250701508
+q27,extracting data from a text file,2,python/0408,0.15958122884483805
+q27,extracting data from a text file,3,python/0531,0.1117019021460874
+q27,extracting data from a text file,4,python/0360,0.09744710099299947
+q27,extracting data from a text file,5,python/0537,0.09238389070526064
+q27,extracting data from a text file,6,python/0553,0.09218834366210463
+q27,extracting data from a text file,7,python/0795,0.07842828575688027
+q27,extracting data from a text file,8,python/0520,0.07492087383591525
+q27,extracting data from a text file,9,python/0313,0.07365974490718387
+q27,extracting data from a text file,10,python/0415,0.07235518928766192
+q28,filter array,1,python/0857,0.22460872054241
+q28,filter array,2,python/0253,0.19119900821610436
+q28,filter array,3,python/0516,0.14202980557730185
+q28,filter array,4,python/0476,0.1080092931799726
+q28,filter array,5,python/0737,0.10294928315086428
+q28,filter array,6,python/0075,0.09413108159647102
+q28,filter array,7,python/0114,0.088242018474743
+q28,filter array,8,python/0729,0.08771522943372244
+q28,filter array,9,python/0265,0.0872062397520854
+q28,filter array,10,python/0678,0.08434135846558992
+q29,find int in string,1,python/0431,0.14348265541366184
+q29,find int in string,2,python/0082,0.11958618114556899
+q29,find int in string,3,python/0849,0.11445579117619317
+q29,find int in string,4,python/0439,0.10634207335051071
+q29,find int in string,5,python/0533,0.09432162395056701
+q29,find int in string,6,python/0504,0.09289587389414865
+q29,find int in string,7,python/0037,0.0879472094270286
+q29,find int in string,8,python/0055,0.08328469002902994
+q29,find int in string,9,python/0600,0.07671310832394815
+q29,find int in string,10,python/0172,0.07243528895242056
+q30,finding time elapsed using a timer,1,python/0254,0.3369884983729651
+q30,finding time elapsed using a timer,2,python/0818,0.21610005590006856
+q30,finding time elapsed using a timer,3,python/0326,0.17609750685926312
+q30,finding time elapsed using a timer,4,python/0199,0.15951285707180266
+q30,finding time elapsed using a timer,5,python/0370,0.1519075353793306
+q30,finding time elapsed using a timer,6,python/0189,0.14438872441868278
+q30,finding time elapsed using a timer,7,python/0000,0.13373701246049047
+q30,finding time elapsed using a timer,8,python/0444,0.11106262333574653
+q30,finding time elapsed using a timer,9,python/0451,0.10777618982895415
+q30,finding time elapsed using a timer,10,python/0368,0.0705474934606685
+q31,format date,1,python/0653,0.36531086648939065
+q31,format date,2,python/0839,0.28250142100311987
+q31,format date,3,python/0838,0.27018392869725555
+q31,format date,4,python/0031,0.167721685186271
+q31,format date,5,python/0786,0.16680571020700374
+q31,format date,6,python/0108,0.15549891716842237
+q31,format date,7,python/0342,0.14432623173263945
+q31,format date,8,python/0397,0.12637728968109085
+q31,format date,9,python/0692,0.12181060119057834
+q31,format date,10,python/0768,0.11965235460470443
+q32,fuzzy match ranking,1,python/0889,0.20909556825841397
+q32,fuzzy match ranking,2,python/0115,0.20394422248374194
+q32,fuzzy match ranking,3,python/0224,0.19511027338416842
+q32,fuzzy match ranking,4,python/0821,0.12878088272992375
+q32,fuzzy match ranking,5,python/0614,0.09452592929810968
+q32,fuzzy match ranking,6,python/0160,0.09157428529628889
+q32,fuzzy match ranking,7,python/0678,0.0848318569680515
+q32,fuzzy match ranking,8,python/0068,0.07495570571292959
+q32,fuzzy match ranking,9,python/0018,0.07408081717244556
+q32,fuzzy match ranking,10,python/0542,0.06003244535984556
+q33,get all parents of xml node,1,python/0456,0.18603674479444343
+q33,get all parents of xml node,2,python/0509,0.16228884366720872
+q33,get all parents of xml node,3,python/0474,0.137430088743348
+q33,get all parents of xml node,4,python/0589,0.13689136192787302
+q33,get all parents of xml node,5,python/0507,0.12780096228272683
+q33,get all parents of xml node,6,python/0698,0.11367108530025616
+q33,get all parents of xml node,7,python/0508,0.10330637840001201
+q33,get all parents of xml node,8,python/0450,0.08386899281372295
+q33,get all parents of xml node,9,python/0056,0.07518148518799883
+q33,get all parents of xml node,10,python/0594,0.06429998431437232
+q34,get current ip address,1,python/0773,0.26027195309594015
+q34,get current ip address,2,python/0817,0.2526133751457707
+q34,get current ip address,3,python/0167,0.2216158426722878
+q34,get current ip address,4,python/0462,0.20565928535316025
+q34,get current ip address,5,python/0330,0.17210932048324812
+q34,get current ip address,6,python/0494,0.1645931036365351
+q34,get current ip address,7,python/0391,0.16058041200326587
+q34,get current ip address,8,python/0859,0.1540561300096195
+q34,get current ip address,9,python/0327,0.14681286620393819
+q34,get current ip address,10,python/0799,0.1377418050497084
+q35,get current observable value,1,python/0799,0.18973506398699486
+q35,get current observable value,2,python/0880,0.16891315819114452
+q35,get current observable value,3,python/0119,0.12496164610358584
+q35,get current observable value,4,python/0383,0.1228553424393168
+q35,get current observable value,5,python/0881,0.12284184659794006
+q35,get current observable value,6,python/0300,0.11461532506307792
+q35,get current observable value,7,python/0002,0.09737602753962629
+q35,get current observable value,8,python/0229,0.09017624752239155
+q35,get current observable value,9,python/0484,0.07170148518110996
+q35,get current observable value,10,python/0680,0.06941494441154906
+q36,get current process id,1,python/0361,0.14497539338071486
+q36,get current process id,2,python/0229,0.1323045594477252
+q36,get current process id,3,python/0799,0.11871940053509933
+q36,get current process id,4,python/0363,0.10088281200510338
+q36,get current process id,5,python/0300,0.08354304982330496
+q36,get current process id,6,python/0002,0.07682265131534038
+q36,get current process id,7,python/0455,0.06012177874576058
+q36,get current process id,8,python/0817,0.05757704457946793
+q36,get current process id,9,python/0429,0.05421043414798095
+q36,get current process id,10,python/0347,0.05201033958253224
+q37,get executable path,1,python/0635,0.21511286192246543
+q37,get executable path,2,python/0502,0.17422625743278616
+q37,get executable path,3,python/0352,0.17101601778381836
+q37,get executable path,4,python/0392,0.1697539221876135
+q37,get executable path,5,python/0298,0.1655201077453592
+q37,get executable path,6,python/0719,0.11266937488954662
+q37,get executable path,7,python/0353,0.0983905164760246
+q37,get executable path,8,python/0255,0.07844744481175457
+q37,get executable path,9,python/0384,0.06326992623756228
+q37,get executable path,10,python/0748,0.06023406345957155
+q38,get inner html,1,python/0940,0.26056162002539707
+q38,get inner html,2,python/0594,0.17374049408332448
+q38,get inner html,3,python/0861,0.14924750263389322
+q38,get inner html,4,python/0495,0.14402030626082976
+q38,get inner html,5,python/0593,0.13324691394675273
+q38,get inner html,6,python/0577,0.11206194832588122
+q38,get inner html,7,python/0561,0.1104803366638425
+q38,get inner html,8,python/0435,0.10809375282804373
+q38,get inner html,9,python/0503,0.10753374746201637
+q38,get inner html,10,python/0196,0.10051065328121435
+q39,get name of enumerated value,1,python/0461,0.16167047835381787
+q39,get name of enumerated value,2,python/0828,0.12624935595722858
+q39,get name of enumerated value,3,python/0214,0.11377744004896832
+q39,get name of enumerated value,4,python/0203,0.09026491089730214
+q39,get name of enumerated value,5,python/0202,0.08576188916073518
+q39,get name of enumerated value,6,python/0010,0.08537072783472094
+q39,get name of enumerated value,7,python/0302,0.07367154399040876
+q39,get name of enumerated value,8,python/0405,0.07010791164722717
+q39,get name of enumerated value,9,python/0847,0.06460421362300749
+q39,get name of enumerated value,10,python/0478,0.06244961351121152
+q40,get the description of a http status code,1,python/0287,0.3728360354829245
+q40,get the description of a http status code,2,python/0911,0.3426782480029257
+q40,get the description of a http status code,3,python/0388,0.23377692099735914
+q40,get the description of a http status code,4,python/0155,0.22989164475774204
+q40,get the description of a http status code,5,python/0389,0.1613456959099179
+q40,get the description of a http status code,6,python/0559,0.14682302081210147
+q40,get the description of a http status code,7,python/0030,0.14457471209190498
+q40,get the description of a http status code,8,python/0426,0.10212893243431315
+q40,get the description of a http status code,9,python/0003,0.08478459922805785
+q40,get the description of a http status code,10,python/0844,0.07544328108456472
+q41,group by count,1,python/0175,0.3004987953120159
+q41,group by count,2,python/0365,0.14445524479137253
+q41,group by count,3,python/0075,0.13228699955102263
+q41,group by count,4,python/0599,0.10954045046519052
+q41,group by count,5,python/0526,0.10808401501299605
+q41,group by count,6,python/0614,0.09876926758034707
+q41,group by count,7,python/0076,0.09270310480481217
+q41,group by count,8,python/0774,0.08071615577925427
+q41,group by count,9,python/0683,0.07129647571760239
+q41,group by count,10,python/0397,0.06972249408448522
+q42,hash set for counting distinct elements,1,python/0371,0.18064188826196284
+q42,hash set for counting distinct elements,2,python/0708,0.17861937154167193
+q42,hash set for counting distinct elements,3,python/0271,0.17841400508241304
+q42,hash set for counting distinct elements,4,python/0670,0.1601096141158223
+q42,hash set for counting distinct elements,5,python/0272,0.15375686511456294
+q42,hash set for counting distinct elements,6,python/0588,0.12368788365908756
+q42,hash set for counting distinct elements,7,python/0447,0.12197577291587285
+q42,hash set for counting distinct elements,8,python/0260,0.11054024811474822
+q42,hash set for counting distinct elements,9,python/0854,0.10261928226420144
+q42,hash set for counting distinct elements,10,python/0674,0.09791211703549677
+q43,heatmap from 3d coordinates,1,python/0869,0.25616076599092785
+q43,heatmap from 3d coordinates,2,python/0489,0.13058936509336827
+q43,heatmap from 3d coordinates,3,python/0275,0.11371023679830605
+q43,heatmap from 3d coordinates,4,python/0488,0.09537637587512432
+q43,heatmap from 3d coordinates,5,python/0926,0.09523132983596572
+q43,heatmap from 3d coordinates,6,python/0562,0.08947708668779186
+q43,heatmap from 3d coordinates,7,python/0398,0.08576775738332428
+q43,heatmap from 3d coordinates,8,python/0627,0.07718407471803072
+q43,heatmap from 3d coordinates,9,python/0241,0.07088816298547834
+q43,heatmap from 3d coordinates,10,python/0245,0.0661786690599074
+q44,how to check if a checkbox is checked,1,python/0133,0.2682397411397307
+q44,how to check if a checkbox is checked,2,python/0134,0.18483677706525367
+q44,how to check if a checkbox is checked,3,python/0192,0.1798123650281272
+q44,how to check if a checkbox is checked,4,python/0061,0.14745681818483738
+q44,how to check if a checkbox is checked,5,python/0091,0.14136125611154873
+q44,how to check if a checkbox is checked,6,python/0026,0.09956986783817821
+q44,how to check if a checkbox is checked,7,python/0898,0.09838672653464402
+q44,how to check if a checkbox is checked,8,python/0191,0.09499576169555655
+q44,how to check if a checkbox is checked,9,python/0468,0.08368626589195907
+q44,how to check if a checkbox is checked,10,python/0664,0.08361318881904102
+q45,how to determine a string is a valid word,1,python/0104,0.1313281710599581
+q45,how to determine a string is a valid word,2,python/0515,0.12462015606258423
+q45,how to determine a string is a valid word,3,python/0232,0.11361522150344706
+q45,how to determine a string is a valid word,4,python/0879,0.09458891869081955
+q45,how to determine a string is a valid word,5,python/0664,0.08678958635800202
+q45,how to determine a string is a valid word,6,python/0630,0.08190578212437599
+q45,how to determine a string is a valid word,7,python/0214,0.0811791306684924
+q45,how to determine a string is a valid word,8,python/0699,0.0788881807272523
+q45,how to determine a string is a valid word,9,python/0856,0.07546061300521537
+q45,how to determine a string is a valid word,10,python/0722,0.07476182412608906
+q46,how to empty array,1,python/0664,0.11478347637559257
+q46,how to empty array,2,python/0473,0.10965449632742423
+q46,how to empty array,3,python/0722,0.09945212874762739
+q46,how to empty array,4,python/0209,0.09654497578386786
+q46,how to empty array,5,python/0022,0.08404218126671417
+q46,how to empty array,6,python/0666,0.08233209913405319
+q46,how to empty array,7,python/0870,0.08219725845073599
+q46,how to empty array,8,python/0792,0.08053336035807591
+q46,how to empty array,9,python/0320,0.07990618427010487
+q46,how to empty array,10,python/0737,0.070158560306298
+q47,how to extract zip file recursively,1,python/0679,0.14066103900408475
+q47,how to extract zip file recursively,2,python/0649,0.12683425245946117
+q47,how to extract zip file recursively,3,python/0688,0.12536418911203284
+q47,how to extract zip file recursively,4,python/0596,0.10074324917351252
+q47,how to extract zip file recursively,5,python/0664,0.09804585744996361
+q47,how to extract zip file recursively,6,python/0722,0.08914023940782959
+q47,how to extract zip file recursively,7,python/0247,0.08558537828491848
+q47,how to extract zip file recursively,8,python/0255,0.08130951706577295
+q47,how to extract zip file recursively,9,python/0537,0.08020978748770677
+q47,how to extract zip file recursively,10,python/0514,0.07629667656909114
+q48,how to get current date,1,python/0762,0.16834669081720868
+q48,how to get current date,2,python/0799,0.11742762997509096
+q48,how to get current date,3,python/0108,0.11677175158396538
+q48,how to get current date,4,python/0592,0.10578698338552933
+q48,how to get current date,5,python/0387,0.09572743222710417
+q48,how to get current date,6,python/0664,0.0955225462665447
+q48,how to get current date,7,python/0653,0.09498828196152731
+q48,how to get current date,8,python/0722,0.09141017452334027
+q48,how to get current date,9,python/0300,0.08263402862063177
+q48,how to get current date,10,python/0342,0.07782636346307853
+q49,how to get database table name,1,python/0810,0.30874020173327454
+q49,how to get database table name,2,python/0847,0.1409753743258877
+q49,how to get database table name,3,python/0827,0.1292335297504848
+q49,how to get database table name,4,python/0919,0.12258885041772724
+q49,how to get database table name,5,python/0203,0.11566246023640249
+q49,how to get database table name,6,python/0372,0.10904398253764269
+q49,how to get database table name,7,python/0828,0.10237087958615584
+q49,how to get database table name,8,python/0202,0.10185723574922109
+q49,how to get database table name,9,python/0664,0.08964944785794354
+q49,how to get database table name,10,python/0022,0.08419743922688604
+q50,how to get html of website,1,python/0311,0.1674377789884722
+q50,how to get html of website,2,python/0722,0.1353868792311813
+q50,how to get html of website,3,python/0100,0.11998802113176368
+q50,how to get html of website,4,python/0801,0.10788582995113148
+q50,how to get html of website,5,python/0387,0.10036245684220832
+q50,how to get html of website,6,python/0664,0.1001476505124465
+q50,how to get html of website,7,python/0593,0.0838766478268482
+q50,how to get html of website,8,python/0495,0.08131206072825253
+q50,how to get html of website,9,python/0022,0.08098650269022784
+q50,how to get html of website,10,python/0237,0.07929686477474464
+q51,how to make the checkbox checked,1,python/0192,0.15713455291102452
+q51,how to make the checkbox checked,2,python/0468,0.14018703305676106
+q51,how to make the checkbox checked,3,python/0091,0.1320304080477804
+q51,how to make the checkbox checked,4,python/0191,0.131127732472567
+q51,how to make the checkbox checked,5,python/0133,0.11191738794773713
+q51,how to make the checkbox checked,6,python/0134,0.11102697979451005
+q51,how to make the checkbox checked,7,python/0898,0.10245055772205891
+q51,how to make the checkbox checked,8,python/0026,0.10051197027942162
+q51,how to make the checkbox checked,9,python/0664,0.08222650203816655
+q51,how to make the checkbox checked,10,python/0722,0.07608958191294266
+q52,how to randomly pick a number,1,python/0090,0.09848156469285319
+q52,how to randomly pick a number,2,python/0664,0.0925993413587212
+q52,how to randomly pick a number,3,python/0722,0.08662587769443097
+q52,how to randomly pick a number,4,python/0645,0.07426723560467469
+q52,how to randomly pick a number,5,python/0022,0.0732033371961107
+q52,how to randomly pick a number,6,python/0368,0.07277825622898074
+q52,how to randomly pick a number,7,python/0870,0.07159635240629134
+q52,how to randomly pick a number,8,python/0194,0.06951758857692439
+q52,how to randomly pick a number,9,python/0387,0.0557079728710116
+q52,how to randomly pick a number,10,python/0050,0.05534569702991546
+q53,how to read .csv file in an efficient way?,1,python/0804,0.131855425522251
+q53,how to read .csv file in an efficient way?,2,python/0112,0.13097789774227145
+q53,how to read .csv file in an efficient way?,3,python/0117,0.1309473793084201
+q53,how to read .csv file in an efficient way?,4,python/0052,0.1209540743718953
+q53,how to read .csv file in an efficient way?,5,python/0531,0.1043126582632656
+q53,how to read .csv file in an efficient way?,6,python/0675,0.09311026278123738
+q53,how to read .csv file in an efficient way?,7,python/0520,0.09115044357475732
+q53,how to read .csv file in an efficient way?,8,python/0835,0.08866529730465145
+q53,how to read .csv file in an efficient way?,9,python/0375,0.08628167717349622
+q53,how to read .csv file in an efficient way?,10,python/0776,0.08296717109738058
+q54,how to read the contents of a .gz compressed file?,1,python/0052,0.12169390154291441
+q54,how to read the contents of a .gz compressed file?,2,python/0781,0.10794200052660491
+q54,how to read the contents of a .gz compressed file?,3,python/0536,0.0967543291664086
+q54,how to read the contents of a .gz compressed file?,4,python/0544,0.09484490488145725
+q54,how to read the contents of a .gz compressed file?,5,python/0459,0.08824504013521356
+q54,how to read the contents of a .gz compressed file?,6,python/0375,0.07999943130180875
+q54,how to read the contents of a .gz compressed file?,7,python/0654,0.0773084944463177
+q54,how to read the contents of a .gz compressed file?,8,python/0664,0.07577180151351495
+q54,how to read the contents of a .gz compressed file?,9,python/0640,0.06882259981155339
+q54,how to read the contents of a .gz compressed file?,10,python/0679,0.06869748207575392
+q55,how to reverse a string,1,python/0664,0.13599651547064412
+q55,how to reverse a string,2,python/0387,0.13503172934983004
+q55,how to reverse a string,3,python/0722,0.12722355627121604
+q55,how to reverse a string,4,python/0022,0.10751047073787882
+q55,how to reverse a string,5,python/0870,0.10515036397445016
+q55,how to reverse a string,6,python/0636,0.1017616334893423
+q55,how to reverse a string,7,python/0107,0.1013279843725177
+q55,how to reverse a string,8,python/0597,0.0958291806671517
+q55,how to reverse a string,9,python/0497,0.09560014853946361
+q55,how to reverse a string,10,python/0404,0.08976131134804378
+q56,html encode string,1,python/0495,0.4163822060416006
+q56,html encode string,2,python/0921,0.143319865785819
+q56,html encode string,3,python/0800,0.13326654559230788
+q56,html encode string,4,python/0435,0.11154489332968108
+q56,html encode string,5,python/0082,0.09993706021561177
+q56,html encode string,6,python/0561,0.09326897308098088
+q56,html encode string,7,python/0430,0.09106950233931527
+q56,html encode string,8,python/0503,0.09078142319432514
+q56,html encode string,9,python/0593,0.08659220758446123
+q56,html encode string,10,python/0196,0.08485243345846388
+q57,html entities replace,1,python/0888,0.24217336744303009
+q57,html entities replace,2,python/0561,0.2353176149681156
+q57,html entities replace,3,python/0437,0.1847875965121612
+q57,html entities replace,4,python/0082,0.1830331585382875
+q57,html entities replace,5,python/0798,0.13609272837442715
+q57,html entities replace,6,python/0435,0.11462414553337308
+q57,html entities replace,7,python/0809,0.10416702331374311
+q57,html entities replace,8,python/0495,0.0927468486574468
+q57,html entities replace,9,python/0631,0.07527743385345508
+q57,html entities replace,10,python/0178,0.07247473603343395
+q58,httpclient post json,1,python/0390,0.31733892726865215
+q58,httpclient post json,2,python/0764,0.24505452254571647
+q58,httpclient post json,3,python/0753,0.19999733756432242
+q58,httpclient post json,4,python/0080,0.15637452786325562
+q58,httpclient post json,5,python/0914,0.146846772248068
+q58,httpclient post json,6,python/0003,0.1370821529402423
+q58,httpclient post json,7,python/0754,0.09692662474099495
+q58,httpclient post json,8,python/0747,0.08414304517010482
+q58,httpclient post json,9,python/0605,0.07513155287874397
+q58,httpclient post json,10,python/0317,0.0701849520779778
+q59,initializing array,1,python/0396,0.3869948054843547
+q59,initializing array,2,python/0320,0.21860912923657366
+q59,initializing array,3,python/0016,0.15951339522477306
+q59,initializing array,4,python/0737,0.13553734890590718
+q59,initializing array,5,python/0265,0.11481092614049311
+q59,initializing array,6,python/0791,0.10656628662109052
+q59,initializing array,7,python/0666,0.10564575268516552
+q59,initializing array,8,python/0007,0.08797255669575026
+q59,initializing array,9,python/0143,0.08175586414400085
+q59,initializing array,10,python/0575,0.07848501223004144
+q60,json to xml conversion,1,python/0290,0.1809449736900139
+q60,json to xml conversion,2,python/0350,0.1410965950892645
+q60,json to xml conversion,3,python/0764,0.13187097173315632
+q60,json to xml conversion,4,python/0474,0.10770487995484493
+q60,json to xml conversion,5,python/0343,0.10244682996538801
+q60,json to xml conversion,6,python/0663,0.10125339155329306
+q60,json to xml conversion,7,python/0355,0.08244542202152483
+q60,json to xml conversion,8,python/0589,0.0781404046222874
+q60,json to xml conversion,9,python/0606,0.07678767002962493
+q60,json to xml conversion,10,python/0715,0.07298224244376676
+q61,k means clustering,1,python/0218,0.24862619852997542
+q61,k means clustering,2,python/0562,0.23605331844283928
+q61,k means clustering,3,python/0563,0.12829969871026886
+q61,k means clustering,4,python/0915,0.12665548677698318
+q61,k means clustering,5,python/0024,0.12571248201221008
+q61,k means clustering,6,python/0677,0.10310985304879876
+q61,k means clustering,7,python/0848,0.08970742125415188
+q61,k means clustering,8,python/0622,0.081499229348138
+q61,k means clustering,9,python/0277,0.07052164984695476
+q61,k means clustering,10,python/0545,0.05572191685852362
+q62,linear regression,1,python/0145,0.2801842727994052
+q62,linear regression,2,python/0846,0.27005878474012057
+q62,linear regression,3,python/0771,0.22242877553503088
+q62,linear regression,4,python/0742,0.0967531724926291
+q62,linear regression,5,python/0616,0.09587993980506174
+q62,linear regression,6,python/0731,0.07751684581900795
+q62,linear regression,7,python/0334,0.06054152426412199
+q62,linear regression,8,python/0887,0.030689424461810357
+q62,linear regression,9,python/0414,0.023299747260959125
+q62,linear regression,10,python/0336,0.015704227965175066
+q63,map to json,1,python/0256,0.13283326842619378
+q63,map to json,2,python/0903,0.1264200131414278
+q63,map to json,3,python/0556,0.11689379555802629
+q63,map to json,4,python/0659,0.10247410281986104
+q63,map to json,5,python/0676,0.0853740913317606
+q63,map to json,6,python/0390,0.08440980270748291
+q63,map to json,7,python/0424,0.07761274472754591
+q63,map to json,8,python/0753,0.07703990942801268
+q63,map to json,9,python/0605,0.07644872553530845
+q63,map to json,10,python/0042,0.07440037716705189
+q64,matrix multiply,1,python/0211,0.2650031075277277
+q64,matrix multiply,2,python/0210,0.2592477367931351
+q64,matrix multiply,3,python/0550,0.16385953446306575
+q64,matrix multiply,4,python/0551,0.16279152546485107
+q64,matrix multiply,5,python/0378,0.15206063548787838
+q64,matrix multiply,6,python/0766,0.08174447428788456
+q64,matrix multiply,7,python/0280,0.08147444914251943
+q64,matrix multiply,8,python/0718,0.07482638228439477
+q64,matrix multiply,9,python/0669,0.07292113513500613
+q64,matrix multiply,10,python/0006,0.06311568635274076
+q65,memoize to disk  - persistent memoization,1,python/0385,0.12355753510017103
+q65,memoize to disk  - persistent memoization,2,python/0072,0.08878015796619314
+q65,memoize to disk  - persistent memoization,3,python/0036,0.08610857851313908
+q65,memoize to disk  - persistent memoization,4,python/0642,0.0726198274033015
+q65,memoize to disk  - persistent memoization,5,python/0198,0.0637213035068399
+q65,memoize to disk  - persistent memoization,6,python/0840,0.054529099412210874
+q65,memoize to disk  - persistent memoization,7,python/0129,0.04683957993605595
+q65,memoize to disk  - persistent memoization,8,python/0171,0.04640057700934811
+q65,memoize to disk  - persistent memoization,9,python/0344,0.03932471669068751
+q65,memoize to disk  - persistent memoization,10,python/0534,0.03931552697192303
+q66,nelder mead optimize,1,python/0136,0.20038112016210974
+q66,nelder mead optimize,2,python/0137,0.15017555191363632
+q66,nelder mead optimize,3,python/0220,0.1494778328174669
+q66,nelder mead optimize,4,python/0615,0.07475217340617811
+q66,nelder mead optimize,5,python/0314,0.05386330893802641
+q66,nelder mead optimize,6,python/0563,0.024466057836965614
+q66,nelder mead optimize,7,python/0000,0.0
+q66,nelder mead optimize,8,python/0001,0.0
+q66,nelder mead optimize,9,python/0002,0.0
+q66,nelder mead optimize,10,python/0003,0.0
+q67,normal distribution,1,python/0464,0.3366406360186668
+q67,normal distribution,2,python/0092,0.20715454502817165
+q67,normal distribution,3,python/0184,0.18280874762786797
+q67,normal distribution,4,python/0862,0.1703967511773559
+q67,normal distribution,5,python/0866,0.1678088107334763
+q67,normal distribution,6,python/0180,0.16075388534327603
+q67,normal distribution,7,python/0314,0.15413137798787208
+q67,normal distribution,8,python/0867,0.14415176658909643
+q67,normal distribution,9,python/0864,0.12517870809846826
+q67,normal distribution,10,python/0741,0.11856327114822741
+q68,output to html file,1,python/0675,0.1413126005922717
+q68,output to html file,2,python/0861,0.12734186404184636
+q68,output to html file,3,python/0343,0.1257689817148618
+q68,output to html file,4,python/0213,0.1164090456750847
+q68,output to html file,5,python/0873,0.11097843722714038
+q68,output to html file,6,python/0750,0.10632082030250337
+q68,output to html file,7,python/0495,0.10147426900628094
+q68,output to html file,8,python/0328,0.09818284062509045
+q68,output to html file,9,python/0359,0.09715220453369716
+q68,output to html file,10,python/0809,0.0807234181776966
+q69,parse binary file to custom class,1,python/0379,0.11549623097590556
+q69,parse binary file to custom class,2,python/0448,0.10445566754993349
+q69,parse binary file to custom class,3,python/0268,0.09775822972152946
+q69,parse binary file to custom class,4,python/0539,0.09049774607248429
+q69,parse binary file to custom class,5,python/0804,0.08865368827561204
+q69,parse binary file to custom class,6,python/0073,0.0839803607726393
+q69,parse binary file to custom class,7,python/0739,0.07583908565454095
+q69,parse binary file to custom class,8,python/0686,0.07421867700396086
+q69,parse binary file to custom class,9,python/0498,0.07277786530144036
+q69,parse binary file to custom class,10,python/0298,0.07256421919066072
+q70,parse command line argument,1,python/0243,0.21811911243702287
+q70,parse command line argument,2,python/0283,0.1690077272501248
+q70,parse command line argument,3,python/0244,0.14733763355129845
+q70,parse command line argument,4,python/0221,0.13556783752442156
+q70,parse command line argument,5,python/0278,0.1147711186827596
+q70,parse command line argument,6,python/0626,0.1065664154618375
+q70,parse command line argument,7,python/0603,0.09731844286740378
+q70,parse command line argument,8,python/0607,0.09397460191835041
+q70,parse command line argument,9,python/0177,0.09290951712529527
+q70,parse command line argument,10,python/0498,0.08227928943641777
+q71,parse json file,1,python/0375,0.3262574292858596
+q71,parse json file,2,python/0778,0.17252878463190735
+q71,parse json file,3,python/0117,0.1283201654418899
+q71,parse json file,4,python/0157,0.12307472026438568
+q71,parse json file,5,python/0744,0.11067338753094356
+q71,parse json file,6,python/0556,0.10092640914722155
+q71,parse json file,7,python/0711,0.09971096778377515
+q71,parse json file,8,python/0754,0.09624770828087338
+q71,parse json file,9,python/0390,0.08432465153357963
+q71,parse json file,10,python/0498,0.07964669780268202
+q72,parse query string in url,1,python/0498,0.25577374741006476
+q72,parse query string in url,2,python/0471,0.21718372716294781
+q72,parse query string in url,3,python/0512,0.18886176586560197
+q72,parse query string in url,4,python/0412,0.18452002079544788
+q72,parse query string in url,5,python/0878,0.1481252769280252
+q72,parse query string in url,6,python/0153,0.13473539061926684
+q72,parse query string in url,7,python/0611,0.1321990409243254
+q72,parse query string in url,8,python/0318,0.1112186616870208
+q72,parse query string in url,9,python/0366,0.10917549330215323
+q72,parse query string in url,10,python/0912,0.10676584637667594
+q73,positions of substrings in string,1,python/0431,0.23158276100359965
+q73,positions of substrings in string,2,python/0378,0.16488713763180698
+q73,positions of substrings in string,3,python/0082,0.1265203159330447
+q73,positions of substrings in string,4,python/0446,0.11841602177796222
+q73,positions of substrings in string,5,python/0586,0.1146173539579368
+q73,positions of substrings in string,6,python/0585,0.11439471964595957
+q73,positions of substrings in string,7,python/0849,0.11183177129761063
+q73,positions of substrings in string,8,python/0442,0.10629709942882966
+q73,positions of substrings in string,9,python/0071,0.05827245191361159
+q73,positions of substrings in string,10,python/0643,0.05793596820190833
+q74,postgresql connection,1,python/0393,0.23582208609314798
+q74,postgresql connection,2,python/0022,0.19482890897411875
+q74,postgresql connection,3,python/0126,0.19163236839962078
+q74,postgresql connection,4,python/0009,0.11571588738717356
+q74,postgresql connection,5,python/0633,0.07588079178987343
+q74,postgresql connection,6,python/0312,0.06824531844788725
+q74,postgresql connection,7,python/0045,0.06658926844380704
+q74,postgresql connection,8,python/0795,0.06417419880181921
+q74,postgresql connection,9,python/0201,0.056561124656293385
+q74,postgresql connection,10,python/0324,0.049966070236896136
+q75,pretty print json,1,python/0605,0.414720678552878
+q75,pretty print json,2,python/0560,0.25286065467828184
+q75,pretty print json,3,python/0110,0.21528786574571385
+q75,pretty print json,4,python/0802,0.20638163211719118
+q75,pretty print json,5,python/0088,0.18412525852050318
+q75,pretty print json,6,python/0183,0.17050153873439672
+q75,pretty print json,7,python/0256,0.15561375064939503
+q75,pretty print json,8,python/0390,0.0780733078629821
+q75,pretty print json,9,python/0375,0.0772743145995275
+q75,pretty print json,10,python/0157,0.07349891359374955
+q76,print model summary,1,python/0093,0.2835659802116589
+q76,print model summary,2,python/0422,0.18315567009213163
+q76,print model summary,3,python/0077,0.1806576587068249
+q76,print model summary,4,python/0078,0.16578398593136226
+q76,print model summary,5,python/0882,0.14881939681125267
+q76,print model summary,6,python/0094,0.13060780709935307
+q76,print model summary,7,python/0165,0.13017986775360887
+q76,print model summary,8,python/0144,0.10292939308023025
+q76,print model summary,9,python/0547,0.10160836763241395
+q76,print model summary,10,python/0336,0.10059052344498107
+q77,priority queue,1,python/0217,0.29869070448130414
+q77,priority queue,2,python/0496,0.2854985124144702
+q77,priority queue,3,python/0438,0.252222613643075
+q77,priority queue,4,python/0530,0.22843275306928906
+q77,priority queue,5,python/0760,0.21698158774468887
+q77,priority queue,6,python/0660,0.17765060630919186
+q77,priority queue,7,python/0085,0.12744063342634812
+q77,priority queue,8,python/0292,0.12395661316785744
+q77,priority queue,9,python/0016,0.08128945666002418
+q77,priority queue,10,python/0121,0.0802653335367743
+q78,randomly extract x items from a list,1,python/0767,0.17823387778667182
+q78,randomly extract x items from a list,2,python/0166,0.1731882363678504
+q78,randomly extract x items from a list,3,python/0608,0.1546784110429564
+q78,randomly extract x items from a list,4,python/0808,0.09167673120946665
+q78,randomly extract x items from a list,5,python/0851,0.09058897797803346
+q78,randomly extract x items from a list,6,python/0308,0.08093776539119611
+q78,randomly extract x items from a list,7,python/0408,0.07711153265747825
+q78,randomly extract x items from a list,8,python/0482,0.07569414272650286
+q78,randomly extract x items from a list,9,python/0516,0.06488502477142545
+q78,randomly extract x items from a list,10,python/0144,0.06450730405337207
+q79,read properties file,1,python/0640,0.23108971745654125
+q79,read properties file,2,python/0672,0.11590072011962273
+q79,read properties file,3,python/0639,0.11279067263605093
+q79,read properties file,4,python/0565,0.11037400762360983
+q79,read properties file,5,python/0700,0.1094202647570873
+q79,read properties file,6,python/0748,0.10713456823916177
+q79,read properties file,7,python/0052,0.10389283018841289
+q79,read properties file,8,python/0566,0.09360760032002591
+q79,read properties file,9,python/0463,0.08478767944623933
+q79,read properties file,10,python/0019,0.07248687466413307
+q80,read text file line by line,1,python/0086,0.14895808669470312
+q80,read text file line by line,2,python/0626,0.1442922505293222
+q80,read text file line by line,3,python/0177,0.14040258838380382
+q80,read text file line by line,4,python/0931,0.13889626104871566
+q80,read text file line by line,5,python/0603,0.13177038073853245
+q80,read text file line by line,6,python/0850,0.1205343262196511
+q80,read text file line by line,7,python/0259,0.11497426063247193
+q80,read text file line by line,8,python/0486,0.11199742694910236
+q80,read text file line by line,9,python/0408,0.10854645970489517
+q80,read text file line by line,10,python/0835,0.10307203621755036
+q81,reading element from html - <td>,1,python/0219,0.1684778888698547
+q81,reading element from html - <td>,2,python/0895,0.10522217515363577
+q81,reading element from html - <td>,3,python/0890,0.0944914529793764
+q81,reading element from html - <td>,4,python/0313,0.08807946249553836
+q81,reading element from html - <td>,5,python/0528,0.08613827744738703
+q81,reading element from html - <td>,6,python/0920,0.07958288688018085
+q81,reading element from html - <td>,7,python/0495,0.07951884367821452
+q81,reading element from html - <td>,8,python/0861,0.06944497621414517
+q81,reading element from html - <td>,9,python/0441,0.06911901167646405
+q81,reading element from html - <td>,10,python/0561,0.06100020787886629
+q82,readonly array,1,python/0650,0.31224612000344043
+q82,readonly array,2,python/0574,0.21723901824795316
+q82,readonly array,3,python/0575,0.1788600520640024
+q82,readonly array,4,python/0737,0.12921967186392877
+q82,readonly array,5,python/0265,0.10945935066627001
+q82,readonly array,6,python/0791,0.10159901090063697
+q82,readonly array,7,python/0666,0.10072138496136601
+q82,readonly array,8,python/0320,0.08530148511537267
+q82,readonly array,9,python/0007,0.08387197330491884
+q82,readonly array,10,python/0143,0.07794505369124342
+q83,regex case insensitive,1,python/0696,0.2525599891784345
+q83,regex case insensitive,2,python/0671,0.16510407772303345
+q83,regex case insensitive,3,python/0023,0.15415603513484694
+q83,regex case insensitive,4,python/0834,0.14445721688018356
+q83,regex case insensitive,5,python/0542,0.12045528797565067
+q83,regex case insensitive,6,python/0614,0.09851543435672123
+q83,regex case insensitive,7,python/0077,0.09626814421485981
+q83,regex case insensitive,8,python/0078,0.09418077270967974
+q83,regex case insensitive,9,python/0889,0.09416526237618049
+q83,regex case insensitive,10,python/0752,0.08981920076835902
+q84,replace in file,1,python/0156,0.20180299815036595
+q84,replace in file,2,python/0028,0.1518589095178612
+q84,replace in file,3,python/0765,0.14283824646463314
+q84,replace in file,4,python/0531,0.08931417462266653
+q84,replace in file,5,python/0178,0.08467592781345462
+q84,replace in file,6,python/0086,0.07906924051961058
+q84,replace in file,7,python/0273,0.07308310517973204
+q84,replace in file,8,python/0888,0.06706374864499637
+q84,replace in file,9,python/0861,0.06549358747195656
+q84,replace in file,10,python/0379,0.0644465522151538
+q85,save list to file,1,python/0703,0.13698927053639776
+q85,save list to file,2,python/0399,0.08370817250920015
+q85,save list to file,3,python/0936,0.08249858017497469
+q85,save list to file,4,python/0359,0.07561431355177027
+q85,save list to file,5,python/0644,0.0731280688740816
+q85,save list to file,6,python/0120,0.06941727192529774
+q85,save list to file,7,python/0314,0.0686872749691545
+q85,save list to file,8,python/0181,0.06776778948643736
+q85,save list to file,9,python/0675,0.06528801652195648
+q85,save list to file,10,python/0458,0.0647172037969584
+q86,scatter plot,1,python/0231,0.22290250116301016
+q86,scatter plot,2,python/0892,0.15368220607903152
+q86,scatter plot,3,python/0548,0.14592316561798105
+q86,scatter plot,4,python/0341,0.13137053189979647
+q86,scatter plot,5,python/0377,0.1268232228658157
+q86,scatter plot,6,python/0623,0.12585682376293555
+q86,scatter plot,7,python/0135,0.10378068849744894
+q86,scatter plot,8,python/0793,0.08113761363457485
+q86,scatter plot,9,python/0245,0.07082807820576051
+q86,scatter plot,10,python/0871,0.06952642846956701
+q87,sending binary data over a serial connection,1,python/0795,0.17832260535961098
+q87,sending binary data over a serial connection,2,python/0043,0.15232400803299462
+q87,sending binary data over a serial connection,3,python/0796,0.13412606897207208
+q87,sending binary data over a serial connection,4,python/0739,0.08385392800056421
+q87,sending binary data over a serial connection,5,python/0362,0.07679545026726328
+q87,sending binary data over a serial connection,6,python/0022,0.07483895249846287
+q87,sending binary data over a serial connection,7,python/0268,0.07278101110328322
+q87,sending binary data over a serial connection,8,python/0648,0.06860973070474755
+q87,sending binary data over a serial connection,9,python/0282,0.06827664139691665
+q87,sending binary data over a serial connection,10,python/0407,0.06016497671856256
+q88,set file attrib hidden,1,python/0572,0.1449649983210378
+q88,set file attrib hidden,2,python/0056,0.11777665279245611
+q88,set file attrib hidden,3,python/0246,0.09280459515642936
+q88,set file attrib hidden,4,python/0589,0.08578297814070371
+q88,set file attrib hidden,5,python/0152,0.08245827016975149
+q88,set file attrib hidden,6,python/0255,0.07066108090286488
+q88,set file attrib hidden,7,python/0414,0.06506143508730969
+q88,set file attrib hidden,8,python/0379,0.05550911069389043
+q88,set file attrib hidden,9,python/0895,0.05485972976433885
+q88,set file attrib hidden,10,python/0073,0.050239879905938666
+q89,set working directory,1,python/0047,0.321785227373773
+q89,set working directory,2,python/0644,0.2950977776541738
+q89,set working directory,3,python/0829,0.28460465519226696
+q89,set working directory,4,python/0005,0.2833316775341872
+q89,set working directory,5,python/0236,0.27172158273065666
+q89,set working directory,6,python/0933,0.24919581247329597
+q89,set working directory,7,python/0830,0.22506229288437404
+q89,set working directory,8,python/0570,0.19392891662236977
+q89,set working directory,9,python/0569,0.19385543392510868
+q89,set working directory,10,python/0124,0.12515421862210188
+q90,socket recv timeout,1,python/0004,0.46616955500752427
+q90,socket recv timeout,2,python/0738,0.3924180351371368
+q90,socket recv timeout,3,python/0625,0.32410136962717784
+q90,socket recv timeout,4,python/0200,0.21895087254151174
+q90,socket recv timeout,5,python/0794,0.16929991386196594
+q90,socket recv timeout,6,python/0261,0.1554228063740002
+q90,socket recv timeout,7,python/0538,0.12585697426255013
+q90,socket recv timeout,8,python/0858,0.1016559464999907
+q90,socket recv timeout,9,python/0066,0.09753599169932509
+q90,socket recv timeout,10,python/0624,0.07193469669488885
+q91,sort string list,1,python/0215,0.17009090435134291
+q91,sort string list,2,python/0729,0.16529439995100786
+q91,sort string list,3,python/0107,0.15843000543191804
+q91,sort string list,4,python/0543,0.1346948624034824
+q91,sort string list,5,python/0837,0.12984894477754558
+q91,sort string list,6,python/0936,0.10337848437477526
+q91,sort string list,7,python/0805,0.10030551703804066
+q91,sort string list,8,python/0749,0.09802155889276626
+q91,sort string list,9,python/0506,0.09766362480788196
+q91,sort string list,10,python/0665,0.09012347931017381
+q92,sorting multiple arrays based on another arrays sorted order,1,python/0410,0.23210396276769596
+q92,sorting multiple arrays based on another arrays sorted order,2,python/0837,0.17488205351400787
+q92,sorting multiple arrays based on another arrays sorted order,3,python/0735,0.1193127632531113
+q92,sorting multiple arrays based on another arrays sorted order,4,python/0684,0.09764341212168794
+q92,sorting multiple arrays based on another arrays sorted order,5,python/0369,0.07931024689572662
+q92,sorting multiple arrays based on another arrays sorted order,6,python/0749,0.07066474597991138
+q92,sorting multiple arrays based on another arrays sorted order,7,python/0597,0.06867438218465696
+q92,sorting multiple arrays based on another arrays sorted order,8,python/0805,0.06610085383122999
+q92,sorting multiple arrays based on another arrays sorted order,9,python/0806,0.06464432098445066
+q92,sorting multiple arrays based on another arrays sorted order,10,python/0543,0.058009657050856804
+q93,string similarity levenshtein,1,python/0212,0.20156813726104297
+q93,string similarity levenshtein,2,python/0139,0.17890919930889904
+q93,string similarity levenshtein,3,python/0017,0.1433377702206063
+q93,string similarity levenshtein,4,python/0584,0.13959462873521455
+q93,string similarity levenshtein,5,python/0083,0.09497412215395891
+q93,string similarity levenshtein,6,python/0643,0.07656455498088761
+q93,string similarity levenshtein,7,python/0797,0.07294927769629184
+q93,string similarity levenshtein,8,python/0782,0.07096738139061624
+q93,string similarity levenshtein,9,python/0146,0.06796056551680255
+q93,string similarity levenshtein,10,python/0899,0.06750128133513474
+q94,string to date,1,python/0653,0.14440259641055916
+q94,string to date,2,python/0789,0.13800562624793022
+q94,string to date,3,python/0768,0.13422535474730388
+q94,string to date,4,python/0108,0.1274717076559889
+q94,string to date,5,python/0355,0.11877779112498721
+q94,string to date,6,python/0342,0.11831279312760101
+q94,string to date,7,python/0515,0.11441584324079351
+q94,string to date,8,python/0853,0.10804934374248601
+q94,string to date,9,python/0786,0.10506897732217446
+q94,string to date,10,python/0397,0.1035989781661042
+q95,underline text in label widget,1,python/0833,0.2007694152904704
+q95,underline text in label widget,2,python/0493,0.14666096365320724
+q95,underline text in label widget,3,python/0325,0.14161530258539407
+q95,underline text in label widget,4,python/0812,0.11446593910655505
+q95,underline text in label widget,5,python/0239,0.08364880116562266
+q95,underline text in label widget,6,python/0135,0.06032457583768732
+q95,underline text in label widget,7,python/0528,0.05992812336088709
+q95,underline text in label widget,8,python/0313,0.0544206738381699
+q95,underline text in label widget,9,python/0637,0.05324676943827702
+q95,underline text in label widget,10,python/0638,0.05324676943827702
+q96,unique elements,1,python/0573,0.25667505134605656
+q96,unique elements,2,python/0481,0.23779137373540898
+q96,unique elements,3,python/0482,0.22300752920066774
+q96,unique elements,4,python/0808,0.19879066418367286
+q96,unique elements,5,python/0284,0.18485786852230304
+q96,unique elements,6,python/0460,0.169169616041867
+q96,unique elements,7,python/0736,0.11880558617811976
+q96,unique elements,8,python/0260,0.10161299024982194
+q96,unique elements,9,python/0581,0.07400523086140448
+q96,unique elements,10,python/0308,0.0537200391115087
+q97,unzipping large files,1,python/0303,0.17164066319702603
+q97,unzipping large files,2,python/0105,0.10443206701225688
+q97,unzipping large files,3,python/0618,0.09267236303677664
+q97,unzipping large files,4,python/0596,0.0880862471438758
+q97,unzipping large files,5,python/0908,0.08503275205516016
+q97,unzipping large files,6,python/0063,0.07539314865929717
+q97,unzipping large files,7,python/0364,0.07177744131222823
+q97,unzipping large files,8,python/0406,0.04803348544820256
+q97,unzipping large files,9,python/0739,0.04753827026940851
+q97,unzipping large files,10,python/0571,0.0472807991067533
+q98,write csv,1,python/0776,0.26457959691668653
+q98,write csv,2,python/0415,0.17609867627054665
+q98,write csv,3,python/0367,0.1758151904900429
+q98,write csv,4,python/0804,0.14615178677187002
+q98,write csv,5,python/0520,0.09821022132987858
+q98,write csv,6,python/0676,0.09091549569015538
+q98,write csv,7,python/0775,0.08962136390491443
+q98,write csv,8,python/0181,0.08666874252112554
+q98,write csv,9,python/0675,0.08238519149378659
+q98,write csv,10,python/0485,0.07265386015889182

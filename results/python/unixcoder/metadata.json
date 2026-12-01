@@ -1,0 +1,14 @@
+{
+  "model": "microsoft/unixcoder-base",
+  "device": "cpu",
+  "batch_size": 2,
+  "max_length": 192,
+  "queries": 99,
+  "documents": 943,
+  "score_matrix_shape": [
+    99,
+    943
+  ],
+  "pooling": "UniXcoder official forward",
+  "normalization": "L2"
+}

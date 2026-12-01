@@ -1,0 +1,36 @@
+{
+  "queries": 99,
+  "documents": 943,
+  "repetitions": 30,
+  "top_k": 3,
+  "pool_sizes": [
+    10,
+    20,
+    50,
+    100,
+    250,
+    500,
+    943
+  ],
+  "mean_agreement_by_pool": {
+    "10": 0.42401795735129066,
+    "20": 0.349719416386083,
+    "50": 0.3519640852974186,
+    "100": 0.39147025813692476,
+    "250": 0.4565656565656565,
+    "500": 0.4231200897867564,
+    "943": 0.30303030303030304
+  },
+  "smallest_minus_full_agreement": 0.12098765432098765,
+  "difference_95pct_bootstrap_ci": [
+    0.06845959595959596,
+    0.173179012345679
+  ],
+  "limitations": [
+    "Random candidate pools are not realistic repository tasks.",
+    "No relevance judgments are used in this experiment.",
+    "This measures agreement sensitivity, not retrieval reliability.",
+    "Repeated pools are not independent observations.",
+    "Bootstrap intervals use query-level averages."
+  ]
+}

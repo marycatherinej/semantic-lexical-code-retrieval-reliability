@@ -1,0 +1,23 @@
+{
+  "evaluation_protocol": "expert-judged candidates only",
+  "relevance_threshold": 2,
+  "queries_evaluated": 99,
+  "mean_judged_candidates": 9.656565656565656,
+  "mean_agreement_at_3": 0.37373737373737376,
+  "same_top1_fraction": 0.18181818181818182,
+  "semantic_top1_accuracy": 0.6363636363636364,
+  "lexical_top1_accuracy": 0.3939393939393939,
+  "hybrid_top1_accuracy": 0.5454545454545454,
+  "hybrid_error_detection_auroc": {
+    "agreement": 0.441358024691358,
+    "semantic_margin": 0.5452674897119343,
+    "lexical_margin": 0.6263374485596709,
+    "semantic_top_score": 0.5740740740740741
+  },
+  "limitations": [
+    "Expert-judged candidates only; not full-corpus retrieval.",
+    "Unjudged documents are excluded, not labelled irrelevant.",
+    "No held-out threshold tuning or significance testing yet.",
+    "Agreement association does not establish causation."
+  ]
+}

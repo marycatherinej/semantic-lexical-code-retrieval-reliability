@@ -1,0 +1,16 @@
+{
+  "queries": 99,
+  "bootstrap_repetitions": 10000,
+  "random_seed": 42,
+  "significance_threshold": 0.05,
+  "statistical_test": "Exact McNemar test",
+  "multiple_testing_correction": "Holm",
+  "evaluation_scope": "Cleaned expert-judged candidate pools",
+  "limitations": [
+    "Confidence intervals are marginal, not simultaneous.",
+    "Statistical inference assumes independent queries.",
+    "Comparisons are exploratory.",
+    "Incomplete relevance judgments.",
+    "No independent external test dataset."
+  ]
+}

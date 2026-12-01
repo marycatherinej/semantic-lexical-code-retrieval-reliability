@@ -1,0 +1,52 @@
+{
+  "evaluation": "five-fold out-of-fold predictions",
+  "queries": 99,
+  "hybrid_errors": 65,
+  "baseline_features": [
+    "semantic_top_score",
+    "semantic_margin"
+  ],
+  "proposed_features": [
+    "semantic_top_score",
+    "semantic_margin",
+    "agreement_at_3"
+  ],
+  "baseline_auroc": 0.6647058823529413,
+  "baseline_95pct_ci": [
+    0.5461635227426218,
+    0.780789345771679
+  ],
+  "proposed_auroc": 0.6909502262443439,
+  "proposed_95pct_ci": [
+    0.5767409514476962,
+    0.8004754230459306
+  ],
+  "auroc_difference": 0.02624434389140262,
+  "difference_95pct_ci": [
+    -0.03212810030728709,
+    0.08424592648730574
+  ],
+  "verification_diagnostics": {
+    "baseline": {
+      "verification_budget": 25,
+      "errors_flagged": 20,
+      "fraction_of_all_errors_flagged": 0.3076923076923077,
+      "accepted_queries": 74,
+      "error_rate_among_accepted": 0.6081081081081081
+    },
+    "proposed": {
+      "verification_budget": 25,
+      "errors_flagged": 20,
+      "fraction_of_all_errors_flagged": 0.3076923076923077,
+      "accepted_queries": 74,
+      "error_rate_among_accepted": 0.6081081081081081
+    }
+  },
+  "cautions": [
+    "Judged-candidate reranking, not full-repository retrieval.",
+    "Bootstrap intervals condition on existing out-of-fold predictions.",
+    "This is a fixed-policy diagnostic, not actual verification.",
+    "No independent external test set.",
+    "An improvement is not established solely by positive point estimates."
+  ]
+}

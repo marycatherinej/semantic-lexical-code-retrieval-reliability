@@ -1,0 +1,20 @@
+{
+  "protocol": "expert-judged candidate reranking",
+  "initial_retriever": "UniXcoder",
+  "verification_action": "replace top result with RRF top result",
+  "risk_prediction": "5-fold out-of-fold logistic regression",
+  "semantic_accuracy": 0.6363636363636364,
+  "always_hybrid_accuracy": 0.5454545454545454,
+  "budgets": [
+    0.2,
+    0.4
+  ],
+  "limitations": [
+    "This is an offline reranking-policy evaluation.",
+    "It does not execute an autonomous coding agent.",
+    "Candidate pools contain only expert-judged methods.",
+    "Verification may rescue or harm retrieval.",
+    "Reported bootstrap intervals condition on out-of-fold predictions.",
+    "Budgets are exploratory, not selected using an independent validation set."
+  ]
+}

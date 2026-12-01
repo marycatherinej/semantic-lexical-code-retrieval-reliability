@@ -1,0 +1,37 @@
+{
+  "queries": 99,
+  "fixed_candidate_budget": 5,
+  "semantic_hit_rate": 0.7878787878787878,
+  "combined_hit_rate": 0.7474747474747475,
+  "rrf_hit_rate": 0.7676767676767676,
+  "combined_minus_semantic": {
+    "difference": -0.04040404040404041,
+    "ci95": [
+      -0.09090909090909091,
+      0.0
+    ]
+  },
+  "rrf_minus_semantic": {
+    "difference": -0.020202020202020204,
+    "ci95": [
+      -0.050505050505050504,
+      0.0
+    ]
+  },
+  "mean_expanded_size": 4.737373737373737,
+  "expanded_hit_rate": 0.7373737373737373,
+  "semantic_same_size_hit_rate": 0.7878787878787878,
+  "expanded_minus_same_size_semantic": {
+    "difference": -0.050505050505050504,
+    "ci95": [
+      -0.10101010101010101,
+      -0.010101010101010102
+    ]
+  },
+  "limitations": [
+    "Expert-judged candidate pools only.",
+    "Relevant-candidate availability is not agent success.",
+    "Some queries have fewer than five judged candidates.",
+    "Strategies are exploratory and not evaluated on an external test set."
+  ]
+}

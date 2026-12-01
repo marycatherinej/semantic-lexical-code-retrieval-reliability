@@ -1,0 +1,4 @@
+model,correct_queries,total_queries,accuracy
+UniXcoder,63,99,0.6363636363636364
+TF-IDF,39,99,0.3939393939393939
+RRF,54,99,0.5454545454545454
