@@ -110,3 +110,37 @@ exactly for Java and Python.
 
 Full reproduction from raw data through UniXcoder
 model inference has not yet been tested.
+
+## Third-Party Software Attribution
+
+This repository includes scripts/unixcoder.py from
+Microsoft's CodeBERT/UniXcoder project.
+
+Copyright (c) Microsoft Corporation.
+Licensed under the MIT License.
+
+The original copyright and license text are retained in:
+third_party_licenses/Microsoft-CodeBERT-MIT.txt
+
+Upstream:
+https://github.com/microsoft/CodeBERT/tree/master/UniXcoder
+
+The microsoft/unixcoder-base model weights are separately
+distributed under Apache-2.0.
+
+## Benchmark Cleaning and Label Provenance
+
+The Java benchmark originally contained 758 functions
+and 769 expert relevance judgments.
+
+Cleaning removed function java/0030, producing
+757 functions and 768 expert judgments.
+
+The Python evaluation contains 943 functions,
+99 queries, and 956 expert judgments.
+
+AI-assisted provisional labels were not treated as
+independent expert judgments.
+
+The exact cleaned score matrices and evaluation inputs
+are not currently distributed in this repository.
