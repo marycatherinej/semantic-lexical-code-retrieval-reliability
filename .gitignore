@@ -33,3 +33,5 @@ checkpoints/
 
 # Temporary semantic verification
 /verify_java_semantic.py
+
+/verify_python_semantic.py
