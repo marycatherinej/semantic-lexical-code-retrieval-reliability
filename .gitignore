@@ -43,3 +43,5 @@ checkpoints/
 /verify_expert_cleaning.py
 
 /full_pipeline_runs/
+
+/README.backup.md
