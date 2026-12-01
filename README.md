@@ -67,3 +67,46 @@ locally executed Python experiments.
 
 If you use this repository, please cite the accompanying paper
 once its publication details become available.
+## Reproducing the Statistical Evaluation
+
+The repository contains Java and Python experimental scripts
+and saved retrieval evaluation results.
+
+### Environment
+
+Python 3.11 was used for the experiments.
+
+Install dependencies by running:
+
+    python -m pip install -r requirements.txt
+
+### Required Evaluation Inputs
+
+Both data/java and data/python must contain:
+
+- corpus.csv
+- queries.csv
+- qrels_expert.csv
+- semantic_scores.npy
+- lexical_scores.npy
+
+The cleaned evaluation inputs are currently excluded
+from the public repository.
+
+### Running the Evaluation
+
+After obtaining the required inputs, run:
+
+    python reproduce_evaluation.py
+
+This executes agreement-feature generation and
+five-fold retrieval-error prediction for both languages.
+
+### Verification
+
+The regenerated agreement features, AUROC predictions,
+and statistical summaries matched the original outputs
+exactly for Java and Python.
+
+Full reproduction from raw data through UniXcoder
+model inference has not yet been tested.
