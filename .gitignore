@@ -35,3 +35,5 @@ checkpoints/
 /verify_java_semantic.py
 
 /verify_python_semantic.py
+
+/rebuild_from_source/
